@@ -1,0 +1,76 @@
+QWidget {
+    color: #18324a;
+    font-size: 14px;
+}
+
+QWidget#root {
+    background: #edf2f7;
+}
+
+QFrame#panel,
+QComboBox QAbstractItemView {
+    background: white;
+}
+
+QLabel#title {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+QLabel#section {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+QSpinBox,
+QComboBox,
+QPlainTextEdit,
+QTableView,
+QTabWidget::pane {
+    background: white;
+    border: 1px solid #d5dfe8;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QTabBar::tab {
+    background: #e4edf4;
+    padding: 10px 14px;
+}
+
+QHeaderView::section {
+    background: #e4edf4;
+    padding: 5px;
+    border: none;
+}
+
+QTableView {
+    alternate-background-color: #f5f8fc;
+    gridline-color: #dfebf3;
+}
+
+QTabBar::tab:selected {
+    background: white;
+    color: #007664;
+}
+
+QPushButton {
+    background: #e4edf4;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+QPushButton:hover {
+    background: #d4e4ee;
+}
+
+QPushButton#run {
+    background: #007e6e;
+    color: white;
+    font-weight: 600;
+}
+
+QPushButton:disabled {
+    color: #99aaba;
+    background: #eaf0f4;
+}
